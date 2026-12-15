@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash logo on Android 12+: the system can play a frame animation (animation-list).
+     The "-v31" folder means Android only uses this file on API 31 and newer.
+     inset leaves room around the money, because the splash crops its icon into a circle.
+     filter="false" keeps the pixels sharp. -->
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android" android:oneshot="false">
+    <item android:duration="60">
+        <inset android:inset="18%">
+            <bitmap android:src="@drawable/logo_money_0" android:filter="false" android:antialias="false" />
+        </inset>
+    </item>
+    <item android:duration="60">
+        <inset android:inset="18%">
+            <bitmap android:src="@drawable/logo_money_1" android:filter="false" android:antialias="false" />
+        </inset>
+    </item>
+    <item android:duration="60">
+        <inset android:inset="18%">
+            <bitmap android:src="@drawable/logo_money_2" android:filter="false" android:antialias="false" />
+        </inset>
+    </item>
+    <item android:duration="60">
+        <inset android:inset="18%">
+            <bitmap android:src="@drawable/logo_money_3" android:filter="false" android:antialias="false" />
+        </inset>
+    </item>
+    <item android:duration="60">
+        <inset android:inset="18%">
+            <bitmap android:src="@drawable/logo_money_4" android:filter="false" android:antialias="false" />
+        </inset>
+    </item>
+    <item android:duration="60">
+        <inset android:inset="18%">
+            <bitmap android:src="@drawable/logo_money_5" android:filter="false" android:antialias="false" />
+        </inset>
+    </item>
+    <item android:duration="60">
+        <inset android:inset="18%">
+            <bitmap android:src="@drawable/logo_money_6" android:filter="false" android:antialias="false" />
+        </inset>
+    </item>
+</animation-list>

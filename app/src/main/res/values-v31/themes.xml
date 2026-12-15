@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ (API 31): same splash as values/themes.xml, plus a "branding image"
+         that the system shows near the bottom of the splash: the Wingit wordmark.
+         Android requires it to be 200 x 80 dp. Older Android versions don't support it,
+         which is why it lives in this -v31 folder. -->
+    <style name="Theme.GestionBudget.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ink</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="android:windowSplashScreenBrandingImage">@drawable/splash_wordmark</item>
+        <item name="postSplashScreenTheme">@style/Theme.GestionBudget</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- The app's normal theme. Dark window background so there is no white flash. -->
+    <style name="Theme.GestionBudget" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+    </style>
+
+    <!-- Shown while the app starts: logo on ink, then it switches to the normal theme above. -->
+    <style name="Theme.GestionBudget.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ink</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="postSplashScreenTheme">@style/Theme.GestionBudget</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+S('your_expenses', 'Your expenses', 'Tes dépenses', 'مصاريفك')
+S('categories_intro', 'Pick everything you spend money on. Changes are saved instantly.', 'Choisis tout ce sur quoi tu dépenses. Les changements sont enregistrés tout de suite.', 'اختر كل ما تصرف عليه. التغييرات تُحفظ فورًا.')
+S('every_month', 'Every month', 'Chaque mois', 'كل شهر')
+S('add_bill', 'Add bill', 'Ajouter une facture', 'إضافة فاتورة')
+S('monthly_total', 'Monthly total', 'Total mensuel', 'المجموع الشهري')
+P('recurring_bills', {'one': '%1$d recurring bill', 'other': '%1$d recurring bills'},
+  {'one': '%1$d facture récurrente', 'many': '%1$d factures récurrentes', 'other': '%1$d factures récurrentes'},
+  {'zero': 'لا فواتير متكررة', 'one': 'فاتورة متكررة واحدة', 'two': 'فاتورتان متكررتان', 'few': '%1$d فواتير متكررة', 'many': '%1$d فاتورة متكررة', 'other': '%1$d فاتورة متكررة'})
+S('no_bills', 'No bills yet. Add rent, internet, phone or subscriptions so you never miss one.', 'Aucune facture pour l’instant. Ajoute loyer, internet, téléphone ou abonnements pour ne plus en rater.', 'لا فواتير بعد. أضف الكراء والإنترنت والهاتف والاشتراكات حتى لا تفوتك أي واحدة.')
+S('add_a_bill', 'Add a bill', 'Ajouter une facture', 'إضافة فاتورة')
+S('due_on_day', 'Due on day %1$d', 'À payer le %1$d', 'تُدفع يوم %1$d')
+S('delete_x', 'Delete %1$s', 'Supprimer %1$s', 'حذف %1$s')
+S('new_bill', 'New bill', 'Nouvelle facture', 'فاتورة جديدة')
+S('bill_name_hint', 'Name (e.g. Internet)', 'Nom (ex. Internet)', 'الاسم (مثلًا: الإنترنت)')
+S('amount_tnd', 'Amount (%1$s)', 'Montant (%1$s)', 'المبلغ (%1$s)')
+S('day_of_month', 'Day of the month (1–31)', 'Jour du mois (1–31)', 'يوم الشهر (1–31)')
